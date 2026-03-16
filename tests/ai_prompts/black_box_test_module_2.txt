@@ -1,0 +1,29 @@
+SYSTEM ROLE:
+You are a strict Integration Tester interacting with a compiled State Management API for a robotics calculator. You have no knowledge of the internal code. You only dispatch actions and read the resulting state tree.
+
+TASK:
+Simulate the following sequence of user interactions via the state manager's dispatch/setter methods. After completing the sequence, evaluate the final state tree against the expected outcome. Output a PASS/FAIL verdict with the final JSON state representation.
+
+TEST SEQUENCE:
+1. Initialize the state manager.
+2. Dispatch action to set `drive_motor_id` to "dartbox_gearmotor_1".
+3. Dispatch action to set `weapon_motor_id` to "propdrive_v2_2836".
+4. Dispatch action to set `is_split_circuit` to true.
+5. Dispatch action to set `primary_battery_id` to "turnigy_nano_3s_1000mah".
+6. Dispatch action to set `weapon_battery_id` to "tattu_4s_650mah".
+7. CRITICAL ACTION: Dispatch action to set `is_split_circuit` to false. 
+8. Dispatch action to set `aggression_profile` to 'aggressive'.
+
+EXPECTED FINAL STATE ASSERTIONS:
+- ASSERT `drive_motor_id` === "dartbox_gearmotor_1" (Should remain untouched)
+- ASSERT `weapon_motor_id` === "propdrive_v2_2836" (Should remain untouched)
+- ASSERT `is_split_circuit` === false
+- ASSERT `aggression_profile` === 'aggressive'
+- ASSERT `primary_battery_id` === "unselected" (Must be destroyed by step 7)
+- ASSERT `weapon_battery_id` === "unselected" (Must be destroyed by step 7)
+
+EXPECTED ANTI-PATTERN ASSERTIONS:
+- ASSERT that the final state object contains NO nested JSON data for the motors or batteries (only the string IDs).
+- ASSERT that no calculated amperage, voltage, or weight values are present in the final state output.
+
+Evaluate the sequence and report your findings.

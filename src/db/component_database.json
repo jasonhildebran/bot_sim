@@ -1,0 +1,230 @@
+{
+    "batteries": [
+        {
+            "id": "bat_life_2s_850_badass",
+            "name": "BadAss 25C 850mah 2S LiFe",
+            "chemistry": "LiFe",
+            "cell_count": 2,
+            "capacity_mah": 850,
+            "c_rating_continuous": 25,
+            "weight_g": 48.0
+        },
+        {
+            "id": "bat_life_3s_850_badass",
+            "name": "BadAss 25C 850mah 3S LiFe",
+            "chemistry": "LiFe",
+            "cell_count": 3,
+            "capacity_mah": 850,
+            "c_rating_continuous": 25,
+            "weight_g": 71.0
+        },
+        {
+            "id": "bat_life_2s_1500_badass",
+            "name": "BadAss 25C 1500mah 2S LiFe",
+            "chemistry": "LiFe",
+            "cell_count": 2,
+            "capacity_mah": 1500,
+            "c_rating_continuous": 25,
+            "weight_g": 79.0
+        },
+        {
+            "id": "bat_life_3s_1500_badass",
+            "name": "BadAss 25C 1500mah 3S LiFe",
+            "chemistry": "LiFe",
+            "cell_count": 3,
+            "capacity_mah": 1500,
+            "c_rating_continuous": 25,
+            "weight_g": 110.0
+        },
+        {
+            "id": "bat_life_2s_1700_badass",
+            "name": "BadAss 25C 1700mah 2S LiFe",
+            "chemistry": "LiFe",
+            "cell_count": 2,
+            "capacity_mah": 1700,
+            "c_rating_continuous": 25,
+            "weight_g": 84.0
+        },
+        {
+            "id": "bat_life_3s_1700_badass",
+            "name": "BadAss 25C 1700mah 3S LiFe",
+            "chemistry": "LiFe",
+            "cell_count": 3,
+            "capacity_mah": 1700,
+            "c_rating_continuous": 25,
+            "weight_g": 124.0
+        }
+    ],
+    "escs": [
+        {
+            "id": "esc_brushed_scorpion_mini",
+            "name": "Robot Power Scorpion Mini Dual Channel 6.5A",
+            "motor_type_supported": "brushed",
+            "max_voltage_in": 28.0,
+            "continuous_current_amps": 6.5,
+            "burst_current_amps": 8.0,
+            "weight_g": 6.0
+        },
+        {
+            "id": "esc_brushed_sabertooth_5a",
+            "name": "Sabertooth Dual 5A Motor Driver",
+            "motor_type_supported": "brushed",
+            "max_voltage_in": 18.0,
+            "continuous_current_amps": 5.0,
+            "burst_current_amps": 10.0,
+            "weight_g": 19.0
+        },
+        {
+            "id": "esc_brushless_mamba_micro_x2",
+            "name": "Castle Creations Mamba Micro X2",
+            "motor_type_supported": "brushless",
+            "max_voltage_in": 16.8,
+            "continuous_current_amps": 25.0,
+            "burst_current_amps": 40.0,
+            "weight_g": 47.0
+        }
+    ],
+    "drive_motors": [
+        {
+            "id": "mot_drive_prem_416",
+            "name": "Premium Planetary Gear Motor 416 RPM",
+            "rated_voltage": 12.0,
+            "output_rpm": 416,
+            "stall_torque_oz_in": 79.0,
+            "continuous_current_amps": 0.8,
+            "stall_current_amps": 4.5,
+            "weight_g": 85.0
+        },
+        {
+            "id": "mot_drive_prem_520",
+            "name": "Premium Planetary Gear Motor 520 RPM",
+            "rated_voltage": 12.0,
+            "output_rpm": 520,
+            "stall_torque_oz_in": 63.0,
+            "continuous_current_amps": 0.8,
+            "stall_current_amps": 4.5,
+            "weight_g": 85.0
+        },
+        {
+            "id": "mot_drive_prem_624",
+            "name": "Premium Planetary Gear Motor 624 RPM",
+            "rated_voltage": 12.0,
+            "output_rpm": 624,
+            "stall_torque_oz_in": 52.0,
+            "continuous_current_amps": 0.8,
+            "stall_current_amps": 4.5,
+            "weight_g": 85.0
+        },
+        {
+            "id": "mot_drive_prem_730",
+            "name": "Premium Planetary Gear Motor 730 RPM",
+            "rated_voltage": 12.0,
+            "output_rpm": 730,
+            "stall_torque_oz_in": 45.0,
+            "continuous_current_amps": 0.8,
+            "stall_current_amps": 4.5,
+            "weight_g": 85.0
+        },
+        {
+            "id": "mot_drive_prem_2737",
+            "name": "Premium Planetary Gear Motor 2737 RPM",
+            "rated_voltage": 12.0,
+            "output_rpm": 2737,
+            "stall_torque_oz_in": 12.0,
+            "continuous_current_amps": 0.8,
+            "stall_current_amps": 4.5,
+            "weight_g": 85.0
+        }
+    ],
+    "weapon_motors": [
+        {
+            "id": "mot_weap_castle_0808_4100",
+            "name": "Castle Creations 0808 4100KV (1:18 Scale)",
+            "max_voltage": 12.6,
+            "kV_rating": 4100,
+            "max_continuous_current_amps": null,
+            "max_burst_current_amps": null,
+            "weight_g": 50.0
+        },
+        {
+            "id": "mot_weap_castle_0808_5300",
+            "name": "Castle Creations 0808 5300KV (1:18 Scale)",
+            "max_voltage": 12.6,
+            "kV_rating": 5300,
+            "max_continuous_current_amps": null,
+            "max_burst_current_amps": null,
+            "weight_g": 50.0
+        },
+        {
+            "id": "mot_weap_castle_0808_8200",
+            "name": "Castle Creations 0808 8200KV (1:18 Scale)",
+            "max_voltage": 8.4,
+            "kV_rating": 8200,
+            "max_continuous_current_amps": null,
+            "max_burst_current_amps": null,
+            "weight_g": 50.0
+        },
+        {
+            "id": "mot_weap_castle_1007_6350",
+            "name": "Castle Creations 1007 Sensored 6350KV (1:16 Scale)",
+            "max_voltage": 12.6,
+            "kV_rating": 6350,
+            "max_continuous_current_amps": null,
+            "max_burst_current_amps": null,
+            "weight_g": 114.0
+        },
+        {
+            "id": "mot_weap_castle_1007_8450",
+            "name": "Castle Creations 1007 Sensored 8450KV (1:16 Scale)",
+            "max_voltage": 8.4,
+            "kV_rating": 8450,
+            "max_continuous_current_amps": null,
+            "max_burst_current_amps": null,
+            "weight_g": 114.0
+        },
+        {
+            "id": "mot_weap_castle_1010_4400",
+            "name": "Castle Creations 1010 Sensored 4400KV (1:16 Scale)",
+            "max_voltage": 16.8,
+            "kV_rating": 4400,
+            "max_continuous_current_amps": null,
+            "max_burst_current_amps": null,
+            "weight_g": 130.0
+        },
+        {
+            "id": "mot_weap_castle_1010_5600",
+            "name": "Castle Creations 1010 Sensored 5600KV (1:16 Scale)",
+            "max_voltage": 12.6,
+            "kV_rating": 5600,
+            "max_continuous_current_amps": null,
+            "max_burst_current_amps": null,
+            "weight_g": 130.0
+        }
+    ],
+    "wheels": [
+        {
+            "id": "whl_generic_5mm_20",
+            "name": "Generic 5mm Hub Wheel 2.0\"",
+            "diameter_inches": 2.0,
+            "weight_g": 35.0
+        },
+        {
+            "id": "whl_generic_5mm_25",
+            "name": "Generic 5mm Hub Wheel 2.5\"",
+            "diameter_inches": 2.5,
+            "weight_g": 35.0
+        },
+        {
+            "id": "whl_generic_5mm_30",
+            "name": "Generic 5mm Hub Wheel 3.0\"",
+            "diameter_inches": 3.0,
+            "weight_g": 35.0
+        },
+        {
+            "id": "whl_generic_5mm_40",
+            "name": "Generic 5mm Hub Wheel 4.0\"",
+            "diameter_inches": 4.0,
+            "weight_g": 35.0
+        }
+    ]
+}
